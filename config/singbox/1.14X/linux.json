@@ -63,6 +63,7 @@
       {"rule_set": "geosite-microsoft@cn", "outbound": "直连"},
       {"rule_set": "geosite-apple@cn", "outbound": "直连"},
       {"rule_set": "geosite-telegram", "outbound": "自动选择"},
+      {"rule_set": "geosite-spotify", "outbound": "美国自动"},
       {"rule_set": "geosite-paypal", "outbound": "美国自动"},
       {"rule_set": "geosite-steam@cn", "outbound": "直连"},
       {"rule_set": "geosite-geolocation-!cn", "outbound": "漏网之鱼"},
@@ -73,7 +74,7 @@
     "rule_set": [
       {"tag": ["fakeipfilter-cn", "fakeipfilter-!cn"], "type": "remote", "format": "source", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qichiyuhub/rule/refs/heads/main/rules/{tag}.json"},
       {"tag": ["siri-ai"], "type": "remote", "format": "source", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/RocM301/Apple-Rule/refs/heads/main/Apple-AI.json"},
-      {"tag": ["geosite-category-ai-!cn", "geosite-microsoft@cn","geosite-apple@cn", "geosite-telegram", "geosite-paypal", "geosite-steam@cn", "geosite-geolocation-!cn", "geosite-cn", "geosite-private"], "type": "remote", "format": "binary", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/{tag}.srs"},
+      {"tag": ["geosite-category-ai-!cn", "geosite-microsoft@cn","geosite-apple@cn", "geosite-telegram", "geosite-spotify", "geosite-paypal", "geosite-steam@cn", "geosite-geolocation-!cn", "geosite-cn", "geosite-private"], "type": "remote", "format": "binary", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/{tag}.srs"},
       {"tag": "geoip-telegram", "type": "remote", "format": "binary", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs"},
       {"tag": "geoip-cn", "type": "remote", "format": "binary", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"}
     ],
