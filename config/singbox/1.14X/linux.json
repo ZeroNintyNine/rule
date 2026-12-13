@@ -75,6 +75,7 @@
       {"tag": ["fakeipfilter-cn", "fakeipfilter-!cn"], "type": "remote", "format": "source", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qichiyuhub/rule/refs/heads/main/rules/{tag}.json"},
       {"tag": ["siri-ai"], "type": "remote", "format": "source", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/RocM301/Apple-Rule/refs/heads/main/Apple-AI.json"},
       {"tag": ["geosite-category-ai-!cn", "geosite-microsoft@cn","geosite-apple@cn", "geosite-telegram", "geosite-spotify", "geosite-paypal", "geosite-steam@cn", "geosite-geolocation-!cn", "geosite-cn", "geosite-private"], "type": "remote", "format": "binary", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/{tag}.srs"},
+      {"tag": "wechat", "type": "remote", "format": "binary", "url": "https://gh-proxy.com/https://github.com/senshinya/singbox_ruleset/raw/refs/heads/main/rule/WeChat/WeChat.srs"},
       {"tag": "geoip-telegram", "type": "remote", "format": "binary", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs"},
       {"tag": "geoip-cn", "type": "remote", "format": "binary", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs"}
     ],
