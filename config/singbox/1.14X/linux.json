@@ -58,7 +58,7 @@
       {"domain_keyword": "cn2gias", "outbound": "Emby"},
       {"domain_keyword": "emby", "outbound": "Emby"},
       {"rule_set": "geosite-private", "outbound": "直连"},
-      {"rule_set": "siri-ai", "outbound": "美国自动"},
+      {"rule_set": "geosite-siri-ai", "outbound": "美国自动"},
       {"rule_set": "geosite-category-ai-!cn", "outbound": "美国自动"},
       {"rule_set": "geosite-microsoft@cn", "outbound": "直连"},
       {"rule_set": "geosite-apple@cn", "outbound": "直连"},
